@@ -31,8 +31,12 @@ mysql:
       cpu: 500m
       memory: 512Mi
 backend:
+  ingressName: novastore-backend
+  serviceName: backend
   replicas: 1
+  servicePort: 8080
   port: 8080
+  ingressHost: ""
   javaToolOptions: "-Xms128m -Xmx384m"
   resources:
     requests:
@@ -42,10 +46,13 @@ backend:
       cpu: 700m
       memory: 640Mi
 frontend:
+  serviceName: frontend
   replicas: 1
-  port: 80
+  servicePort: 80
+  ingressName: novastore-frontend
   serviceType: NodePort
   nodePort: 30080
+  ingressHost: ""
   resources:
     requests:
       cpu: 50m
@@ -53,3 +60,7 @@ frontend:
     limits:
       cpu: 200m
       memory: 128Mi
+ingress:
+  enabled: false
+  className: traefik
+  annotations: {}

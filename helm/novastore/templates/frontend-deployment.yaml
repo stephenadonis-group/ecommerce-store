@@ -25,6 +25,6 @@ spec:
           image: {{ .Values.images.frontend }}
           imagePullPolicy: {{ .Values.images.pullPolicy }}
           ports:
-            - containerPort: {{ .Values.frontend.port }}
+            - containerPort: {{ .Values.frontend.servicePort }}
           resources:
             {{- toYaml .Values.frontend.resources | nindent 12 }}
