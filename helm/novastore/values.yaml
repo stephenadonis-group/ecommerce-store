@@ -1,8 +1,8 @@
 namespace: novastore
 createNamespace: true
 images:
-  backend: stephenadonis/novastore-backend:b66e658
-  frontend: stephenadonis/novastore-frontend:b66e658
+  backend: stephenadonis/novastore-backend:01ba389
+  frontend: stephenadonis/novastore-frontend:01ba389
   mysql: mysql:8.0
   pullPolicy: IfNotPresent
 # Override with -f values-secret.yaml. Do not commit real passwords.
@@ -65,5 +65,4 @@ ingress:
   enabled: true
   className: traefik
   annotations: {}
-
 createSecrets: false
