@@ -1,8 +1,8 @@
 namespace: novastore
 createNamespace: true
 images:
-  backend: stephenadonis/novastore-backend:01ba389
-  frontend: stephenadonis/novastore-frontend:01ba389
+  backend: stephenadonis/novastore-backend:01aae75
+  frontend: stephenadonis/novastore-frontend:01aae75
   mysql: mysql:8.0
   pullPolicy: IfNotPresent
 # Override with -f values-secret.yaml. Do not commit real passwords.
