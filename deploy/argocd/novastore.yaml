@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: novastore
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/stephenadonis-group/ecommerce-store.git
+    targetRevision: main
+    path: helm/novastore
+    helm:
+      releaseName: novastore
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: novastore
+  syncPolicy:
+    automated:
+      selfHeal: true
+      prune: false
