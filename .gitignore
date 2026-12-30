@@ -33,3 +33,24 @@ logs/
 .env.*
 !.env.example
 kubectl
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+crash.log
+
+*.terraform
+.terraform.lock.hcl
+variables.tf
+
+trust.json
+terraform/eksctl_Linux_amd64.tar.gz
+trust.json
+trust-backup.json
+/iam_policy.json
+/fix-lbc.sh

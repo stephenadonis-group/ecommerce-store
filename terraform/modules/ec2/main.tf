@@ -135,7 +135,7 @@ resource "aws_instance" "jump_server" {
     encrypted   = true
   }
 
-  user_data = base64encode(templatefile("${path.module}/userdata.sh", {
+  user_data = base64encode(templatefile("${path.module}/ec2.sh", {
     cluster_name = var.cluster_name
     aws_region   = var.aws_region
   }))

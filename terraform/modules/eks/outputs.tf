@@ -14,6 +14,17 @@ output "cluster_certificate_authority" {
   sensitive   = true
 }
 
+
+output "alb_controller_role_arn" {
+  description = "IAM role ARN for the ALB controller"
+  value       = aws_iam_role.alb_controller.arn
+}
+
+output "ebs_csi_role_arn" {
+  description = "IAM role ARN for the EBS CSI driver"
+  value       = aws_iam_role.ebs_csi.arn
+}
+
 output "cluster_security_group_id" {
   description = "Security group ID of the EKS cluster"
   value       = aws_security_group.cluster.id
@@ -29,15 +40,7 @@ output "node_security_group_id" {
   value       = aws_eks_cluster.this.vpc_config[0].cluster_security_group_id
 }
 
-output "alb_controller_role_arn" {
-  description = "IAM role ARN for the ALB controller"
-  value       = aws_iam_role.alb_controller.arn
-}
 
-output "ebs_csi_role_arn" {
-  description = "IAM role ARN for the EBS CSI driver"
-  value       = aws_iam_role.ebs_csi.arn
-}
 
 output "oidc_provider_arn" {
   description = "OIDC provider ARN"

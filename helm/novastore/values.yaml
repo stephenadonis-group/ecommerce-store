@@ -23,10 +23,11 @@ imagePullSecrets:
 mysql:
   database: novastore
   storage: 2Gi
+  storageClassName: gp2
   resources:
     requests:
-      cpu: 100m
-      memory: 256Mi
+      cpu: 50m
+      memory: 128Mi
     limits:
       cpu: 500m
       memory: 512Mi
@@ -61,6 +62,8 @@ frontend:
       cpu: 200m
       memory: 128Mi
 ingress:
-  enabled: false
+  enabled: true
   className: traefik
   annotations: {}
+
+createSecrets: false

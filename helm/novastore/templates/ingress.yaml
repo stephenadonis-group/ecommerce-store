@@ -57,11 +57,4 @@ spec:
                 name: {{ .Values.backend.serviceName }}
                 port:
                   number: {{ .Values.backend.servicePort }}
-          - path: /actuator/prometheus
-            pathType: Exact
-            backend:
-              service:
-                name: {{ .Values.backend.serviceName }}
-                port:
-                  number: {{ .Values.backend.servicePort }}
 {{- end }}

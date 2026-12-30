@@ -45,15 +45,8 @@ output "node_group_role_arn" {
   value       = module.eks.node_group_role_arn
 }
 
-output "alb_controller_role_arn" {
-  description = "IAM role ARN for the ALB controller"
-  value       = module.eks.alb_controller_role_arn
-}
 
-output "ebs_csi_role_arn" {
-  description = "IAM role ARN for the EBS CSI driver"
-  value       = module.eks.ebs_csi_role_arn
-}
+
 
 # ──────────────────────────────────────────────
 # Jump Server Outputs
@@ -79,4 +72,14 @@ output "jump_server_instance_id" {
 output "kubeconfig_command" {
   description = "Command to update kubeconfig"
   value       = "aws eks update-kubeconfig --name ${module.eks.cluster_name} --region ${var.aws_region}"
+}
+
+output "alb_controller_role_arn" {
+  description = "IAM role ARN for the ALB controller"
+  value       = module.eks.alb_controller_role_arn
+}
+
+output "ebs_csi_role_arn" {
+  description = "IAM role ARN for the EBS CSI driver"
+  value       = module.eks.ebs_csi_role_arn
 }

@@ -15,7 +15,7 @@ terraform {
   backend "s3" {
     bucket  = "novastore-terraform-state-1"
     key     = "eks/terraform.tfstate"
-    region  = "us-east-1"
+    region  = "eu-north-1"
     encrypt = true
   }
 }

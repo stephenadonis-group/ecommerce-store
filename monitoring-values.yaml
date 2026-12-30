@@ -1,0 +1,18 @@
+grafana:
+  ingress:
+    enabled: true
+    ingressClassName: traefik
+    hosts: [grafana.steveops.site]
+prometheus:
+  ingress:
+    enabled: true
+    ingressClassName: traefik
+    hosts: [prometheus.steveops.site]
+    annotations:
+      traefik.ingress.kubernetes.io/router.middlewares: monitoring-prom-auth@kubernetescrd
+  prometheusSpec:
+    additionalScrapeConfigs:
+      - job_name: novastore-backend
+        metrics_path: /actuator/prometheus
+        static_configs:
+          - targets: ["backend.novastore.svc.cluster.local:8080"]

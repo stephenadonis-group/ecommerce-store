@@ -4,7 +4,7 @@
 variable "aws_region" {
   description = "AWS region for all resources"
   type        = string
-  default     = "us-east-1"
+  default     = "eu-north-1"
 }
 
 variable "project_name" {
@@ -40,7 +40,7 @@ variable "cluster_version" {
 variable "node_instance_type" {
   description = "EC2 instance type for EKS worker nodes"
   type        = string
-  default     = "t3.micro"
+  default     = "t3.medium"
 }
 
 variable "node_desired_size" {
@@ -73,7 +73,7 @@ variable "create_jump_server" {
 variable "jump_server_instance_type" {
   description = "EC2 instance type for the jump server"
   type        = string
-  default     = "t2.medium"
+  default     = "t3.micro"
 }
 
 variable "jump_server_allowed_ssh_cidrs" {
