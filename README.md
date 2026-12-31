@@ -37,7 +37,7 @@ NovaStore is a full-stack online store (React, Spring Boot, MySQL), containerise
 Shoppers can browse and search products, keep a cart and wishlist, place orders and write reviews.
 
 ## Architecture
-
+mermaid```
 flowchart TB
     dev([Developer])
     gh[("GitHub Repo<br/>code · Helm chart · Terraform")]
@@ -136,8 +136,7 @@ flowchart TB
     class fe,be app
     class db,ebs datastore
     class prom,graf,csi obs
-
-
+```
 
 ## Tech stack
 
