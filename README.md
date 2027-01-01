@@ -404,3 +404,13 @@ Also delete the Route 53 records, certificate and any IAM roles created by hand.
 - Metrics and Grafana dashboards are not persisted.
 - Upgrade Spring Boot and Java to supported versions.
 - Remove the seeded test account before real users sign up.
+
+
+
+## Screenshots
+
+### NovaStore application
+![NovaStore application](docs/nexora-ui.png)
+
+### Argo CD
+![Argo CD dashboard](docs/argocd-nexora-ui.png)
